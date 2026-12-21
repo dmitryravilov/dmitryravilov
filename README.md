@@ -10,12 +10,13 @@ I started my career in QA automation, which still shapes how I build software. I
 
 
 ## Tech Stack
-• Backend: PHP (Laravel, Symfony), Go, REST APIs
-• Frontend: JavaScript (ES6+), Vue.js
-• Data & Observability: PostgreSQL, MySQL, Redis, MongoDB, Grafana
-• Infrastructure & Quality: Docker, AWS, Google Cloud, CI/CD, Automated Testing
 
-Open To
+- **Backend:** PHP (Laravel, Symfony), Go, REST APIs
+- **Frontend:** JavaScript (ES6+), Vue.js
+- **Data & Observability:** PostgreSQL, MySQL, Redis, MongoDB, Grafana
+- **Infrastructure & Quality:** Docker, AWS, Google Cloud, CI/CD, Automated Testing
+
+## Open To
 
 I am open to remote B2B opportunities worldwide as a Lead Software Engineer, Senior Backend Engineer, Technical Lead, Software Architect, or hands-on Engineering Manager.
 Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/dmitry-ravilov/).
