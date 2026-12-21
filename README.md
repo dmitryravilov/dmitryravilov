@@ -1,18 +1,21 @@
 # Lead Backend Engineer
 
-Backend systems, APIs, and reliable applications
+Backend systems, financial infrastructure, and reliable applications.
 
 ## About
 
-Senior PHP developer and team lead. More than 6 years have been focused on backend development, with solid frontend experience and a background in QA automation that still shapes how I think about quality and reliability. Over the years, I’ve built and maintained customer‑scoring engines, loyalty platforms, regulatory systems, and secure banking integrations.
+I'm a Lead Software Engineer with 8+ years of experience, including 7+ years building backend systems for investment and financial products. Over the years, I've built customer-scoring engines, loyalty platforms, payment systems, banking integrations, and compliance-heavy tools where reliability and data integrity are critical.
+A few highlights from my work include automating payment flows to cut manual reconciliation by 30%, and redesigning KYC/AML pipelines to bring user onboarding down from hours to minutes. I regularly lead complex data migrations, system modernizations, and audits while setting engineering standards and reviewing pull requests.
+I started my career in QA automation, which still shapes how I build software. I focus heavily on edge cases, failure scenarios, and production stability rather than just the happy path. Today, I combine hands-on coding with technical leadership, guiding teams to deliver practical solutions without overcomplicating the architecture.
 
-I’ve taken part in audits, worked through complex data migrations, and spent plenty of time untangling long‑running systems so they stay fast, stable, and easier to maintain. I review pull requests and set clear standards.
-
-Most of my work is in PHP with Laravel, alongside Vue.js. I work with Docker on a daily basis for local development and deployments. Sometimes I use Go in my side projects and in smaller backend services when I need something simple and fast.
 
 ## Tech Stack
+• Backend: PHP (Laravel, Symfony), Go, REST APIs
+• Frontend: JavaScript (ES6+), Vue.js
+• Data & Observability: PostgreSQL, MySQL, Redis, MongoDB, Grafana
+• Infrastructure & Quality: Docker, AWS, Google Cloud, CI/CD, Automated Testing
 
-* Backend: PHP (Laravel, Symfony), Golang, REST APIs
-* Frontend: JavaScript (ES6+), Vue.js
-* Infrastructure & DevOps: Docker, AWS, CI/CD Pipelines
-* Data & Observability: SQL (PostgreSQL/MySQL), Grafana
+Open To
+
+I am open to remote B2B opportunities worldwide as a Lead Software Engineer, Senior Backend Engineer, Technical Lead, Software Architect, or hands-on Engineering Manager.
+Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/dmitry-ravilov/).
